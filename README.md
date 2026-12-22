@@ -58,29 +58,44 @@ This USB ships with a curated installer for the highest-quality, locally operabl
 
 ---
 
-## ⚙️ Quick Start Guide
+## ⚙️ Installation & First Run
 
-### Step 1: Initialize the Engine
-Depending on the computer you are currently plugged into, navigate into the respective Operating System folder and double-click/run the install script. 
-* **Windows:** Double-click `Windows/install.bat`
-* **macOS:** Open Terminal, drag in `Mac/install.command`, and press Enter.
-* **Linux:** Run `bash Linux/install.sh`
-* **Android:** Open Termux, run `bash Android/install.sh` (see Android section below)
+### 1. Download and extract
 
-> **Note:** Initializing simply downloads the tiny 50MB execution engine specific to that computer to the `Shared/bin` folder. 
+- Click **[Download NEXUS AI (ZIP)](https://github.com/HamDan78637/Nexus-Project/archive/refs/heads/main.zip)** above, or clone the repository:
+  ```bash
+  git clone https://github.com/HamDan78637/Nexus-Project.git
+  ```
+- Extract the ZIP completely. Keep the `Windows`, `Mac`, `Linux`, `Android`, and `Shared` folders together; the platform scripts rely on the shared files.
+- Put the folder on your computer or a writable USB/SSD. Keep an internet connection for the initial engine and model downloads.
 
-### Step 2: Download AI Models 
-It is highly recommended to run the model download phase via a **Windows PC** (`Windows/install.bat`), which provides an interactive, terminal-based catalog to easily select and download highly curated, uncensored GGUF Models. 
-*(If you do not have a Windows PC, simply download your `.gguf` weights from HuggingFace and place them into the `Shared/models` folder manually).*
+### 2. Install the engine and choose a model
 
-### Step 3: Launch
-Open the respective OS folder and run the `start` script:
-* **Windows:** `Windows/start-fast-chat.bat`
-* **macOS:** `Mac/start.command`
-* **Linux:** `bash Linux/start.sh`
-* **Android:** `bash Android/start.sh` (in Termux)
+Run the installer for the device you will use:
 
-The engine will spin up securely in the background, and your default web browser will automatically open the locally-served Chat UI.
+| Platform | Installer |
+| --- | --- |
+| Windows | Double-click `Windows/install.bat` and follow the prompts. |
+| macOS | Open Terminal and run `bash Mac/install.command`. Python 3 must be installed. |
+| Linux | Open a terminal in the extracted folder and run `bash Linux/install.sh`. Python 3 must be installed. |
+| Android | Install Termux from [F-Droid](https://f-droid.org/en/packages/com.termux/), then run `bash Android/install.sh` inside Termux. The Android installer sets up Termux packages and builds its engine; keep Termux open while it runs. |
+
+Choose one or more models in the installer's menu; enter model numbers separated by commas, or choose the custom option if offered. The installer stores the engine and models under `Shared`, so do not move or rename that folder. Model files can be several gigabytes—check available storage before downloading.
+
+### 3. Start NEXUS AI
+
+After installation, run the launcher from the extracted project folder:
+
+| Platform | Launcher |
+| --- | --- |
+| Windows | Double-click `Windows/start-fast-chat.bat`. |
+| macOS | Run `bash Mac/start.command` in Terminal. |
+| Linux | Run `bash Linux/start.sh` in a terminal. |
+| Android | Run `bash Android/start.sh` in Termux. |
+
+The local chat interface should open in your browser. If it does not, keep the launcher running and open `http://localhost:3333` manually. Stop the local server with **Ctrl+C** in its terminal.
+
+**iPhone/iPad:** There is no native iOS installer in this repository. The provided mobile-native installer is for Android/Termux; a browser on the same Wi-Fi may be able to connect to a running computer using the network URL printed by its launcher.
 
 ---
 
