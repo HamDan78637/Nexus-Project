@@ -1,6 +1,10 @@
 # NEXUS AI ⚡
 
-**NEXUS AI** is a fully air-gapped, zero-dependency, plug-and-play Local AI environment created by **Hamdan Suhail**. It is designed to run seamlessly from your **local hard drive** or a **portable USB/SSD**, executing large language models directly on your hardware with no internet required.
+**NEXUS AI** is a fully air-gapped, zero-dependency, plug-and-play Local AI environment rebranded and published by **Hamdan Suhail**, based on the original project by **TechJarves**. It is designed to run seamlessly from your **local hard drive** or a **portable USB/SSD**, executing large language models directly on your hardware with no internet required.
+
+## Download
+
+[**⬇ Download NEXUS AI (ZIP)**](https://github.com/HamDan78637/Nexus-Project/archive/refs/heads/main.zip) · [Browse releases](https://github.com/HamDan78637/Nexus-Project/releases)
 
 With a unified architecture, you can initialize your AI models once and choose to keep them on your system or carry them with you across Windows, macOS, and Linux PCs.
 
@@ -145,4 +149,4 @@ If you want to use the Heavyweight AI from your phone while lounging on the couc
 
 ## Creator
 
-NEXUS AI was created by **Hamdan Suhail**.
+NEXUS AI branding and this published edition are maintained by **[Hamdan Suhail](https://github.com/HamDan78637)**. The original software project was created by **[TechJarves](https://github.com/techjarves)**.
